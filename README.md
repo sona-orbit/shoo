@@ -2,7 +2,7 @@
 
 Shoo is a hand-drawn sticker book for your Mac desktop. Stick a sticker on the desktop, tell it which apps or windows it looks after, and one click hides them all; click again and everything comes back exactly where it was. Handy before screen sharing or when you just want a clean desk. Available on the Mac App Store for macOS 14 or later.
 
-[Website](https://sona-orbit.github.io/shoo/) · [Mac App Store](https://apps.apple.com/app/id6826754561) · [Support](https://sona-orbit.github.io/shoo/support/) · [Privacy](https://sona-orbit.github.io/shoo/privacy/)
+[Website](https://sonaorbit.app/shoo/) · [Mac App Store](https://apps.apple.com/app/id6826754561) · [Support](https://sonaorbit.app/shoo/support/) · [Privacy](https://sonaorbit.app/shoo/privacy/)
 
 ## Features
 
@@ -17,11 +17,11 @@ Shoo is a hand-drawn sticker book for your Mac desktop. Stick a sticker on the d
 
 ## Guides
 
-- [Hide Windows and Desktop Files Before Sharing Your Mac Screen](https://sona-orbit.github.io/shoo/blog/hide-windows-before-screen-sharing-mac/)
+- [Hide Windows and Desktop Files Before Sharing Your Mac Screen](https://sonaorbit.app/shoo/blog/hide-windows-before-screen-sharing-mac/)
 
 ## About this repository
 
-- Source of the Shoo website, served by GitHub Pages at https://sona-orbit.github.io/shoo/
+- Source of the Shoo website, served by GitHub Pages at https://sonaorbit.app/shoo/
 - Pages in English, Español, Deutsch, Français, Português (Brasil), Tiếng Việt, 繁體中文, 简体中文, 日本語, 한국어 and ไทย.
 - Static HTML and CSS with a little vanilla JavaScript; no build step on this repository.
 - Published by Sona Orbit. Issues and pull requests are turned off.
